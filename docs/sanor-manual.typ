@@ -1,7 +1,6 @@
 #import "@preview/zebraw:0.6.3": zebraw
 #import "@preview/rowmantic:0.5.0": rowgrid, rowtable
 #import "@preview/tidy:0.4.3"
-#import "@preview/codly:1.3.0": *
 #import "../src/lib.typ" as sanor
 
 #let info = toml("../typst.toml")

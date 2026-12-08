@@ -1,4 +1,4 @@
-#import "@preview/cetz:0.5.2" as cetz: draw
+#import "@preview/cetz:0.5.3" as cetz: draw
 #import "component.typ"
 
 /// CeTZ component constructor

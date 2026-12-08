@@ -1,4 +1,4 @@
-#import "@preview/sanor:0.3.0": *
+#import "@preview/sanor:0.3.1": *
 
 // Set up presentation format.
 #set page(paper: "presentation-16-9", fill: luma(20))
@@ -219,6 +219,7 @@
 
     #set align(center + horizon)
     // import the predefined CeTZ objects
+    #import "@preview/cetz:0.5.3"
     #import components.cetz as cc
     #cetz.canvas({
       import cetz.draw: *
@@ -259,7 +260,7 @@
     #tag("back", "It is back!")
     #set align(horizon)
 
-    #import "@preview/cetz:0.5.0"
+    #import "@preview/cetz:0.5.3"
     #cetz.canvas({
       import cetz.draw: *
       set-style(stroke: white)
@@ -295,7 +296,7 @@
     #tag("back", "It did not come back...")
     #set align(horizon)
 
-    #import "@preview/cetz:0.5.0"
+    #import "@preview/cetz:0.5.3"
     #cetz.canvas({
       import cetz.draw: *
       set-style(stroke: white)

@@ -1,5 +1,5 @@
 #!/bin/bash
-version="0.3.0"
+version="0.3.1"
 
 cd ../gallery/
 # Loop through every file ending in .typ
