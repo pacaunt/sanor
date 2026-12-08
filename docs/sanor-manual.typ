@@ -434,7 +434,7 @@ Then, the created case can be used in rules like
 ```
 === Predefined Cases
 Some modification that are used very often can be named within the object/tag so that it can be applied by calling the case's name. Let's see this usage from the following example.
-#zebraw(source-example("../assets/example-named-case.typ"), line-range: (5, 18))
+#zebraw(source-example("../assets/example-named-case.typ"), line-range: (5, 19))
 #render-pdf("../assets/example-named-case.pdf", pages: 3)
 There are some important cases that are predefined by default for all tagged elements:
 + #code(`"hidden"`) case: the modification when the element is hidden. It is some kind of `hide` function by default, but you can change it by redefining this in object initialization.
@@ -455,7 +455,7 @@ Note that all component will have `name` keyword argument for naming the object 
 ```
 
 === Predefined Components
-You can import the 'mcomps' module containing predefined markup components for drawing basic stuff like rectangle, circle, block, etc. These defined components have the same name as the standard Typst's, so you have to carefully import them with 
+You can import the `components.markup` module containing predefined markup components for drawing basic stuff like rectangle, circle, block, etc. These defined components have the same name as the standard Typst's, so you have to carefully import them with 
 ```
 #import components.markup as mc
 ```
@@ -482,7 +482,7 @@ $a$ // selected
 )
 This usually works with 'grouped' elements like `$a^x$`, `$a_x$`, `$(..)$`, `block`, `rect` and so on. However, the 'sequential' elements like `$x + y$` do not work as expected, because Typst may collapse the sequence with another surrounding sequence making the element not detectable. 
 
-=== Ppfpc Integration 
+=== Pdfpc Integration 
 This package imports the Polylux's pdfpc module and integrated within the slide function. To use this feature, please refer to their package:
 #link("https://polylux.dev/book/external/pdfpc.html").
 
