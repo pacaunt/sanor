@@ -1,4 +1,4 @@
-#import "@local/sanor:0.3.0": * 
+#import "@local/sanor:0.3.1": * 
 
 #set page(paper: "presentation-16-9")
 #set text(size: 25pt)
