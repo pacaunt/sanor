@@ -91,13 +91,13 @@ There are several Typst presentation packages, each with different strengths. Ch
 Add the package to your Typst project:
 
 ```typst
-#import "@preview/sanor:0.3.0": *
+#import "@preview/sanor:0.3.1": *
 ```
 
 ## Quick Start
 
 ```typst
-#import "@preview/sanor:0.3.0": *
+#import "@preview/sanor:0.3.1": *
 
 #slide(s => ([
   // A short hand to avoid repeating `s`.
@@ -252,6 +252,7 @@ I always wanted to include such transformation of elements into Typst presentati
 Then, when I started creating some slides with it, I thought of a way to integrate this package with [Tanim](https://github.com/OrangeX4/tanim), a program that lets you create animations from Typst documents. Since the frame-by-frame specification is already implemented, the only remaining (VERY complex) task is to interpolate those discrete animations over a period of time. Since Typst HTML export is starting to mature, I think it is possible to upgrade this package into a tool for animated HTML presentations like [Manim-Slides](https://github.com/jeertmans/manim-slides). 
 
 ## Change Log
+- **0.3.1** Fix handout interaction behavior.
 - **0.3.0** Updated documentation for the new release.
   - Added support for `tag(name, body)` callbacks that receive a non-hidden tagging helper for nested tagging.
   - Changed internal representation of cases, rules, and objects. *minor breaking change*.
